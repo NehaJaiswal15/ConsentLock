@@ -1,1 +1,6 @@
 ConsentLock-Implementation-Plan.md
+
+.venv/
+__pycache__/
+*.pyc
+/data/
